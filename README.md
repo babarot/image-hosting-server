@@ -23,16 +23,16 @@ When `GITHUB_CLIENT_ID` is set, a browser-based upload interface is available at
 <tr>
 <td>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://assets.babarot.dev/files/2026/03/69e44a34f3e75a5b.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://assets.babarot.dev/files/2026/03/23cc4d37f2820354.png">
-    <img alt="/login" src="https://assets.babarot.dev/files/2026/03/23cc4d37f2820354.png" width="250">
+    <source media="(prefers-color-scheme: dark)" srcset="https://gazo.dev/assets/b648401d-67a9-47f5-83c8-1db77dd9a82f.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://gazo.dev/assets/55aee741-d809-4450-a612-844ef220e2f6.png">
+    <img alt="/login" src="https://gazo.dev/assets/55aee741-d809-4450-a612-844ef220e2f6.png" width="250">
   </picture>
 </td>
 <td>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://assets.babarot.dev/files/2026/03/0f7e6b1f28e1855b.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://assets.babarot.dev/files/2026/03/da9000f81ff6a286.png">
-    <img alt="/ui" src="https://assets.babarot.dev/files/2026/03/da9000f81ff6a286.png" width="250">
+    <source media="(prefers-color-scheme: dark)" srcset="https://gazo.dev/assets/6bb989e5-77f2-4cc7-a7fb-9bcd49630418.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://gazo.dev/assets/070b1ce1-7f0b-49f9-8043-94d89bd2920b.png">
+    <img alt="/ui" src="https://gazo.dev/assets/070b1ce1-7f0b-49f9-8043-94d89bd2920b.png" width="250">
   </picture>
 </td>
 </tr>
