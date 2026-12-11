@@ -9,7 +9,7 @@ COPY *.go ./
 COPY static/ static/
 RUN CGO_ENABLED=0 GOOS=linux go build -ldflags="-s -w" -o /image-hosting-server .
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates tzdata \
     && mkdir -p /data/images \
