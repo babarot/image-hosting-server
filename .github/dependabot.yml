@@ -45,6 +45,9 @@ updates:
 
   - package-ecosystem: github-actions
     directory: /
+    # This workflow is synced from github-config and updated there
+    exclude-paths:
+      - .github/workflows/arbitre.yaml
     schedule:
       interval: weekly
       day: monday
