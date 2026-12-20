@@ -1,31 +1,61 @@
+# Synced from babarot/github-config. Version updates wait 7 days after
+# a release; security updates do not wait. Minor and patch updates come
+# grouped, one pull request for each ecosystem, and each major comes on
+# its own.
+# Labels are managed by github-config, which deletes the labels it does
+# not define, so every update sets ones it defines.
 version: 2
 updates:
   - package-ecosystem: gomod
     directory: /
     schedule:
       interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: Asia/Tokyo
     cooldown:
       default-days: 7
+    labels:
+      - dependencies
+      - changelog/skip
     groups:
       gomod:
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
+      gomod-security:
+        applies-to: security-updates
         patterns: ["*"]
 
   - package-ecosystem: docker
     directory: /
     schedule:
       interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: Asia/Tokyo
     cooldown:
       default-days: 7
+    labels:
+      - dependencies
+      - changelog/skip
     groups:
       docker:
         patterns: ["*"]
+        update-types: ["minor", "patch"]
 
   - package-ecosystem: github-actions
     directory: /
     schedule:
       interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: Asia/Tokyo
     cooldown:
       default-days: 7
+    labels:
+      - dependencies
+      - changelog/skip
     groups:
       github-actions:
         patterns: ["*"]
+        update-types: ["minor", "patch"]
